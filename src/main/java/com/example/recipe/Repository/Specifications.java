@@ -2,6 +2,7 @@ package com.example.recipe.Repository;
 import com.example.recipe.Model.RecipeEntry;
 import org.springframework.data.jpa.domain.Specification;
 import jakarta.persistence.criteria.Expression;
+import java.lang.*;
 public class Specifications {
 
     public static Specification<RecipeEntry> compare(
